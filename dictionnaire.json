@@ -1,0 +1,86 @@
+[
+    {
+        "name": "Nege",
+        "type": "Nom",
+        "definition": "Ferme, champ cultivé",
+        "examples": [
+            {
+                "bambara": "Nege in ka di - Le champ est bon",
+                "french": "Le champ est bon"
+            },
+            {
+                "bambara": "N be nege ke - Je cultive le champ",
+                "french": "Je cultive le champ"
+            }
+        ],
+        "relatedWords": [
+            "dugukolo",
+            "foroba",
+            "sene"
+        ]
+    },
+    {
+        "name": "Dugukolo",
+        "type": "Nom",
+        "definition": "Terre, sol, territoire",
+        "examples": [
+            {
+                "bambara": "Dugukolo ka di - La terre est bonne",
+                "french": "La terre est bonne"
+            },
+            {
+                "bambara": "Dugukolo in be nege ye - Cette terre est un champ",
+                "french": "Cette terre est un champ"
+            }
+        ],
+        "relatedWords": [
+            "nege",
+            "dugu",
+            "kolo"
+        ]
+    },
+    {
+        "name": "Sene",
+        "type": "Nom",
+        "definition": "Agriculture, culture",
+        "examples": [
+            {
+                "bambara": "Sene ka nyi - L'agriculture est bonne",
+                "french": "L'agriculture est bonne"
+            }
+        ],
+        "relatedWords": [
+            "nege",
+            "dugukolo"
+        ]
+    },
+    {
+        "name": "Foroba",
+        "type": "Adjectif",
+        "definition": "Public, commun",
+        "examples": [
+            {
+                "bambara": "Foroba yoro - Lieu public",
+                "french": "Lieu public"
+            }
+        ],
+        "relatedWords": [
+            "dugu"
+        ]
+    },
+    {
+        "name": "Dugu",
+        "type": "Nom",
+        "definition": "Village, localité",
+        "examples": [
+            {
+                "bambara": "Dugu in ka di - Ce village est bien",
+                "french": "Ce village est bien"
+            }
+        ],
+        "relatedWords": [
+            "dugukolo",
+            "foroba"
+        ]
+    }
+]
